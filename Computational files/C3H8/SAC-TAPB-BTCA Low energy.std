@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="latin1"?>
+<studyTableDocument>
+	<data>
+		<models/>
+		<predictions/>
+		<fields>
+			<field id="Structure" type="structure" userdata="Structure" description="Structure"/>
+			<field id="GrandPot" type="double" userdata="GrandPot" description="Grand potential"/>
+			<field id="Etot" type="double" userdata="Etot" description="Total energy"/>
+			<field id="Einter" type="double" userdata="Einter" description="Interaction energy"/>
+			<field id="Enonbond" type="double" userdata="Enonbond" description="Non-bond energy"/>
+			<field id="Evdw" type="double" userdata="Evdw" description="van der Waals energy"/>
+			<field id="Eelectrostatic" type="double" userdata="Eelectrostatic" description="Electrostatic energy"/>
+			<field id="Eintra" type="double" userdata="Eintra" description="Intramolecular energy"/>
+		</fields>
+		<systems>
+			<system id="{95BE84D7-F499-489D-A056-7317BD6BC7D6}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 1.xsd" name="SAC-TAPB-BTCA Low energy - 1"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.081120313032</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.461241279265</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.081120313032</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.081120313032</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.941581891493</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.13953842153841</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{F03D8D64-AF8C-44C9-BDE6-66C2221F2063}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 2.xsd" name="SAC-TAPB-BTCA Low energy - 2"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.01733908771</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.397460053944</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.01733908771</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.01733908771</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.867540728923</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14979835878724</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{13D06594-42C6-4F75-A0C0-FE854CBD171B}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 3.xsd" name="SAC-TAPB-BTCA Low energy - 3"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.011785785307</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.391906751541</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.011785785307</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-201.011785785307</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.86181665941</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14996912589734</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{4F038870-06EE-4FA2-AF97-FD1264F1797A}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 4.xsd" name="SAC-TAPB-BTCA Low energy - 4"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.951106448655</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.331227414888</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.951106448655</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.951106448655</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.805096006822</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14601044183301</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{FB82D7A2-BF13-4EF1-8968-C4E21113C657}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 5.xsd" name="SAC-TAPB-BTCA Low energy - 5"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.93259967668</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.312720642914</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.93259967668</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.93259967668</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.796341777038</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.13625789964226</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{2DEC9BC0-7523-4330-8C53-15D723AA9D1B}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 6.xsd" name="SAC-TAPB-BTCA Low energy - 6"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.926344540299</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.306465506533</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.926344540299</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.926344540299</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.779039768266</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14730477203326</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{5EF1CBBD-416F-4F7B-9330-3F7C9AED65C2}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 7.xsd" name="SAC-TAPB-BTCA Low energy - 7"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.909721056556</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.28984202279</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.909721056556</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.909721056556</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.767927046921</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14179400963478</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{68F79BA9-CB8F-4961-AB41-DF24B0C8AE34}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 8.xsd" name="SAC-TAPB-BTCA Low energy - 8"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.905761984397</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.285882950631</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.905761984397</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.905761984397</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.764649766088</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14111221830898</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{E25386EE-D568-4387-83DF-F2B954E7FFB4}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 9.xsd" name="SAC-TAPB-BTCA Low energy - 9"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.879996852993</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.260117819227</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.879996852993</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.879996852993</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.737797005322</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14219984767132</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+			<system id="{06861D38-39DE-49E4-8B12-372D18A45517}">
+				<datum status="1">
+					<containedObject url=".\\SAC-TAPB-BTCA Low energy - 10.xsd" name="SAC-TAPB-BTCA Low energy - 10"/>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.872610095178</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-343.252731061412</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.872610095178</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-200.872610095178</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-199.73229749533</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-1.14031259984845</value>
+				</datum>
+				<datum status="1">
+					<value type="R8">-142.380120966234</value>
+				</datum>
+			</system>
+		</systems>
+	</data>
+	<sheets activeSheet="0">
+		<cellStyles/>
+		<sheet title="Sheet 1" id="{7BDE44DA-27EE-49B4-9FFD-A808CC0D9D99}">
+			<rows defaultHeight="30" headerWidth="20">
+				<row sysId="{95BE84D7-F499-489D-A056-7317BD6BC7D6}"/>
+				<row sysId="{F03D8D64-AF8C-44C9-BDE6-66C2221F2063}"/>
+				<row sysId="{13D06594-42C6-4F75-A0C0-FE854CBD171B}"/>
+				<row sysId="{4F038870-06EE-4FA2-AF97-FD1264F1797A}"/>
+				<row sysId="{FB82D7A2-BF13-4EF1-8968-C4E21113C657}"/>
+				<row sysId="{2DEC9BC0-7523-4330-8C53-15D723AA9D1B}"/>
+				<row sysId="{5EF1CBBD-416F-4F7B-9330-3F7C9AED65C2}"/>
+				<row sysId="{68F79BA9-CB8F-4961-AB41-DF24B0C8AE34}"/>
+				<row sysId="{E25386EE-D568-4387-83DF-F2B954E7FFB4}"/>
+				<row sysId="{06861D38-39DE-49E4-8B12-372D18A45517}"/>
+			</rows>
+			<columns defaultWidth="85" headerHeight="45">
+				<column fieldId="Structure" width="209"/>
+				<column fieldId="GrandPot" width="81"/>
+				<column fieldId="Etot" width="81"/>
+				<column fieldId="Einter" width="95"/>
+				<column fieldId="Enonbond" width="92"/>
+				<column fieldId="Evdw" width="115"/>
+				<column fieldId="Eelectrostatic" width="104"/>
+				<column fieldId="Eintra" width="112"/>
+			</columns>
+			<cells>
+				<styles>
+					<styleRef count="80">0</styleRef>
+				</styles>
+				<colors>
+					<block>,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</block>
+				</colors>
+			</cells>
+		</sheet>
+	</sheets>
+</studyTableDocument>
